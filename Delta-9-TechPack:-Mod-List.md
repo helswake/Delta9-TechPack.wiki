@@ -1,4 +1,6 @@
-Primary Mods:
+Name(Linked) / Version / Author
+
+###Primary Mods:
 Buildcraft
 Logistics Pipes
 QuarryPlus
@@ -17,7 +19,7 @@ ReactorCraft
 ElectriCraft
 Ender IO
 
-Secondary Mods:
+###Secondary Mods:
 Enhanced Portals 3
 Power Converters
 Project Red
@@ -29,14 +31,14 @@ Iron Chests
 Ender Storage
 Backpacks!
 
-Misc Mods:
+###Misc Mods:
 Carpenter’s Blocks
 Chisel
 Treecapitator
 VeinMiner
 CrystalWing
 
-Utility Mods:
+###Utility Mods:
 NEI
 Addons
 Integration
