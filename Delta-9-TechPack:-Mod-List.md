@@ -1,21 +1,21 @@
 ### Primary Mods:
-  *Buildcraft  
-    -Logistics Pipes  
-    -QuarryPlus  
-  *IndustrialCraft2  
-    -Advanced Solars  
-    -Compact Solars  
-    -GraviSuite  
-    -NuclearControl  
-  *Thermal Expansion 4  
-    -SolarFlux  
-  *MineFactory Reloaded  
-  *Applied Energistics 2  
-    -IntelligentEnergistics  
-  *RotaryCraft  
-    -ReactorCraft  
-    -ElectriCraft  
-  *Ender IO  
+  Buildcraft  
+    Logistics Pipes  
+    QuarryPlus  
+  IndustrialCraft2  
+    Advanced Solars  
+    Compact Solars  
+    GraviSuite  
+    NuclearControl  
+  Thermal Expansion 4  
+    SolarFlux  
+  MineFactory Reloaded  
+  Applied Energistics 2  
+    IntelligentEnergistics  
+  RotaryCraft  
+    ReactorCraft  
+    ElectriCraft  
+  Ender IO  
   
 ### Secondary Mods:
   Enhanced Portals 3  
