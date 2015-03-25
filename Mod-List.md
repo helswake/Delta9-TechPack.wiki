@@ -31,6 +31,23 @@
 [OpenBlocks] | 1.3
 [IronChests] | 6.0.62.742
 [Backpacks!] | 3.0.3
+|||
+| **MISC MODS** | |
+[Carpenter’s Blocks] | 3.3.5
+[Chisel 2] | 2.3.7.34
+[VeinMiner] | 0.26.1
+[TreeCapitator] | 2.0.4
+[CrystalWing] | r02
+|||
+| **UTILITY MODS** | |
+[Inventory Tweaks] | 1.59
+[JourneyMap] | 5.0.1
+[NotEnoughKeys] | 1.0.0b29
+[NotEnoughItems] | 1.0.4.90
+— [NEI Addons] | 1.12.5.17
+— [NEI Integration] | 1.0.7
+[WAILA] | 1.5.10
+
 
 
 [BuildCraft]: http://www.mod-buildcraft.com/
@@ -64,20 +81,16 @@
 [IronChests]: http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1280827-1-5-and-up-forge-universal-ironchests-5-0
 [Backpacks!]: http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1291844-backpacks-by-brad16840
 
+[Carpenter’s Blocks]: http://www.carpentersblocks.com/
+[Chisel 2]: http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2254671-chisel-2-2-3-7
+[VeinMiner]: http://minecraft.curseforge.com/mc-mods/67133-veinminer
+[Treecapitator]: http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1281180-daftpvfs-mods-treecapitator-crystalwing
+[CrystalWing]: http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1281180-daftpvfs-mods-treecapitator-crystalwing
 
-
-
-###Misc Mods:
-Carpenter’s Blocks
-Chisel
-Treecapitator
-VeinMiner
-CrystalWing
-
-###Utility Mods:
-NEI
-Addons
-Integration
-WAILA
-Inventory Tweaks
-Journey Map
+[Inventory Tweaks]: http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1288184-inventory-tweaks-1-58-july-25
+[JourneyMap]: http://journeymap.techbrew.net/
+[NotEnoughKeys]: http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/2277165-notenoughkeys
+[NotEnoughItems]: http://chickenbones.net/Pages/links.html
+[NEI Addons]: http://bdew.net/neiaddons/
+[NEI Integration]: http://minecraft.curseforge.com/mc-mods/225251-nei-integration
+[WAILA]: http://www.minecraftforum.net/forums/mapping-and-modding/minecraft-mods/1289765-waila-1-5-7-for-1-7-10-1-6-0-for-1-8-1
