@@ -1,13 +1,13 @@
-# Primary Mods:
-  Buildcraft
-    Logistics Pipes
-    QuarryPlus
-  IndustrialCraft2
-    Advanced Solars
-    Compact Solars
-    GraviSuite
-    NuclearControl
-  Thermal Expansion 4
+## Primary Mods:
+  Buildcraft  
+    Logistics Pipes  
+    QuarryPlus  
+  IndustrialCraft2  
+    Advanced Solars  
+    Compact Solars  
+    GraviSuite  
+    NuclearControl  
+  Thermal Expansion 4  
     SolarFlux
   MineFactory Reloaded
   Applied Energistics 2
